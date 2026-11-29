@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop">
 </p>
 
-👾 *Thanks for stopping by.*
+👾
 
 <div align="center">
   <img width="220" src="https://github.com/dsyaliddell/dsyaliddell/blob/main/github_art.png" alt="aesthetic visual" />
