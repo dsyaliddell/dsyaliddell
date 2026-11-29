@@ -2,7 +2,7 @@
 
 **Web & Multimedia Programming** | **Software Development & Analytics**  
 
-🌴_______________
+🌴_______________👾
 
 <p>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop">
 </p>
-  👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾👾
+
 <div align="center">
   <img width="220" src="https://github.com/dsyaliddell/dsyaliddell/blob/main/github_art.png" alt="aesthetic visual" />
 </div>
