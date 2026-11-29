@@ -14,5 +14,5 @@
 </p>
 
 <div align="center">
-  <img width="220" src="https://github.com/dsyaliddell/dsyaliddell/blob/main/github_art.png" alt="aesthetic visual" />
+  <img width="220" src="https://github.com/dsyaliddell/dsyaliddell/blob/main/github_art2.jpg" alt="aesthetic visual" />
 </div>
